@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN" data-accent="ikb">
+<head>
+  <meta charset="utf-8">
+  <title>在沪收购 Hermès Birkin · 小红书封面</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Noto+Sans+SC:wght@300;400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <style>
+    /* ========== Swiss International ========== */
+
+    /* Accent colors */
+    :root, [data-accent="ikb"] {
+      --bg: #fafafa;
+      --fg: #0a0a0a;
+      --muted: #6b6b6b;
+      --line: #e0e0e0;
+      --accent: #0050e6;
+      --accent-soft: #e6f0ff;
+      --fg-rgb: 10,10,10;
+    }
+
+    /* Reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: #1a1a1a;
+      font-family: "Inter", -apple-system, sans-serif;
+      color: var(--fg);
+      padding: 64px 32px;
+    }
+    .sheet {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 48px;
+    }
+
+    /* Poster board */
+    .poster {
+      position: relative;
+      width: 1080px;
+      height: 1440px;
+      background: var(--bg);
+      color: var(--fg);
+      overflow: hidden;
+    }
+
+    /* Content */
+    .content {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      padding: 96px 88px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Typography - Swiss rule: larger = lighter */
+    .t-meta {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: .10em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .h-hero {
+      font-family: "Inter", sans-serif;
+      font-weight: 300;
+      font-size: 120px;
+      line-height: 1.02;
+      letter-spacing: -.02em;
+      margin: 0 0 32px;
+      color: var(--fg);
+    }
+    .h-statement {
+      font-family: "Inter", sans-serif;
+      font-weight: 400;
+      font-size: 40px;
+      line-height: 1.25;
+      letter-spacing: -.01em;
+      margin: 0 0 48px;
+      color: var(--muted);
+    }
+    .body-swiss {
+      font-family: "Noto Sans SC", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.55;
+      color: rgba(var(--fg-rgb), .80);
+      margin: 0;
+    }
+
+    /* Accent block */
+    .card-fill {
+      background: var(--accent);
+      color: white;
+      padding: 32px 36px;
+      margin: 0 0 40px;
+      border-radius: 4px;
+    }
+    .card-fill .body-swiss {
+      color: rgba(255,255,255,.95);
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+    .card-fill .body-swiss:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+    .foot {
+      margin-top: auto;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 18px;
+      letter-spacing: .10em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* Utility */
+    .emoji { font-size: 1.1em; }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+
+    <!-- Page 2: Hermès Birkin (Swiss IKB) -->
+    <section class="poster" id="page-02">
+      <div class="content">
+        <p class="t-meta">在沪 · 顶价收购</p>
+        <h1 class="h-hero">在沪收购<br>Hermès<br>Birkin25</h1>
+        <p class="h-statement">顶价收购不讲价</p>
+
+        <div class="card-fill">
+          <p class="body-swiss">成色不限<span class="emoji">✨</span></p>
+          <p class="body-swiss">全新二手都要</p>
+          <p class="body-swiss">现金结算</p>
+        </div>
+
+        <div class="body-swiss">
+          <p style="margin-bottom: 20px;">专业评估团队</p>
+          <p style="margin-bottom: 0;">当天出价 · 即刻成交</p>
+        </div>
+
+        <p class="foot">上海全市 · 专业评估</p>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# 输出目录
+
+此目录存放生成的封面图。
+
+## 示例输出
+
+- `01-chanel-cf-safe.png` - Chanel CF 安全合规版
+- `02-hermes-birkin-safe.png` - Hermès Birkin 安全合规版
+- `03-lv-neverfull-safe.png` - LV Neverfull 安全合规版
+
+运行 `python generate_xhs_safe.py` 即可生成。
